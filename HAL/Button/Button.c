@@ -10,8 +10,8 @@
  *                  active-high/active-low reads with and without debouncing.
  */
 
-#include "../../MCAL/DIO/DIO.h"
 #include "Button.h"
+#include "../../MCAL/DIO/DIO.h"
 
 
 /**

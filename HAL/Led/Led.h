@@ -13,7 +13,7 @@
 #ifndef LED_H
 #define LED_H
 
-#include "../../MCAL/Dio/Dio.h"
+#include <stdint.h>
 
 void Led_Init(uint8_t port, uint8_t pinNum);
 void Led_On(uint8_t port, uint8_t pinNum);

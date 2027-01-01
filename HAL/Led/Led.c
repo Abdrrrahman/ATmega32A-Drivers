@@ -11,6 +11,7 @@
  */
 
 #include "Led.h"
+#include "../../MCAL/DIO/DIO.h"
 
 /**
  * @brief			Configures the LED pin as an output.

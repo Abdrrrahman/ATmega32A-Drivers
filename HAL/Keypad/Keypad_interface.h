@@ -12,6 +12,8 @@
 #ifndef KEYPAD_INTERFACE_H
 #define KEYPAD_INTERFACE_H
 
+#include <stdint.h>
+
 // <<<<<<<<<<<<<<<<<<   Interface   >>>>>>>>>>>>>>>>>>
 
 #define KEYPAD_NO_KEY                   '\0'

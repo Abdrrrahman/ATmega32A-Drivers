@@ -10,8 +10,8 @@
  *                  on/off/toggle/write control and status reading.
  */
 
-#include "../../MCAL/DIO/DIO.h"
 #include "Active_Buzzer.h"
+#include "../../MCAL/DIO/DIO.h"
 
 /**
  * @brief			Configures the buzzer pin as an output.

@@ -17,6 +17,7 @@
     #error "F_CPU is not defined!"
 #endif
 #include <util/delay.h>
+#include <stdint.h>
 
 #define IS_PULL_UP                      1
 #define NOT_PULL_UP                     0

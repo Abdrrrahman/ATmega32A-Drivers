@@ -11,6 +11,7 @@
  */
 
 #include "Seven_Segment_BCD.h"
+#include "../../MCAL/DIO/DIO.h"
 
 /**
  * @brief			Configures the four BCD data pins of the chosen nibble as outputs.

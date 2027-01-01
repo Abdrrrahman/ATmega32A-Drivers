@@ -11,6 +11,7 @@
  */
 
 #include "Seven_Segment.h"
+#include "../../MCAL/DIO/DIO.h"
 
 static const uint8_t sev_seg_map[] = { 
     0b00111111, // 0

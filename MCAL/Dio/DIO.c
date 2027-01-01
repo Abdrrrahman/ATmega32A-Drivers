@@ -11,7 +11,7 @@
  *                  covering pin, nibble and port direction, read, write and pull-up control.
  */
 
-#include "Dio.h"
+#include "DIO.h"
 #include "../../LIB/std_macros.h"
 #include <avr/io.h>
 

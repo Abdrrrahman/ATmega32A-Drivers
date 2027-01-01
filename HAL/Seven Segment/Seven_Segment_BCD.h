@@ -13,7 +13,7 @@
 #ifndef SEVEN_SEGMENT_BCD_H
 #define SEVEN_SEGMENT_BCD_H
 
-#include "../../MCAL/Dio/Dio.h"
+#include <stdint.h>
 
 void Seven_seg_Bcd_Init(uint8_t port, uint8_t is_lowerNibble);
 void Seven_seg_Bcd_Write(uint8_t port, uint8_t is_lowerNibble, uint8_t displayValue);

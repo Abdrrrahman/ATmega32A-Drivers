@@ -13,6 +13,8 @@
 #ifndef ACTIVE_BUZZER_H
 #define ACTIVE_BUZZER_H
 
+#include <stdint.h>
+
 void Buzzer_Init(uint8_t port, uint8_t pinNum);
 void Buzzer_On(uint8_t port, uint8_t pinNum);
 void Buzzer_Off(uint8_t port, uint8_t pinNum);
